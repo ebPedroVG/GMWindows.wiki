@@ -1,0 +1,3 @@
+# Welcome to the GMWindows wiki!
+Here I'll be trying to help out with the basics of what you need to understand to use this. However, it's required you have some basic GameMaker language knowledge, otherwise you won't understand a thing. That said though, I hope I can help the people who are interesting in using this in their future projects to understand how everything is laid out. If you need help, join our discord in the link below.
+[https://dc.railgun.works/electroshack](https://dc.railgun.works/electroshack)
